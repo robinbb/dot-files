@@ -18,3 +18,5 @@ export TERM='tmux-256color'
 
 eval "$(direnv hook zsh)"
 eval "$(ssh-agent)"
+
+export CLAUDE_CONFIG_DIR="${HOME}/.config/claude"
