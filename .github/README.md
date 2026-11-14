@@ -15,4 +15,9 @@ fi
 alias dot="git --git-dir="${DOTFILES}" --work-tree=${HOME}"
 ( cd "$DOTFILES" && git config --local status.showUntrackedFiles no )
 dot checkout
+dot branch --set-upstream-to=origin/main main
+dot config core.logAllRefUpdates true
 ```
+
+Ensure that you understand the ramifications of replacing config files by those
+in this repo before executing the above.
