@@ -1,5 +1,3 @@
-Be concise.
-
 ## Version Control
 
 - Never commit unless explicitly asked.
